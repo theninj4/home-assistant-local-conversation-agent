@@ -1,0 +1,15 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Local Conversation Agent",
+        "description": "Configure your local LLM endpoint.",
+        "data": {
+          "url": "URL",
+          "api_type": "API Type",
+          "model": "Model Name"
+        }
+      }
+    }
+  }
+}
